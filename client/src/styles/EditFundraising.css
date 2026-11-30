@@ -1,7 +1,7 @@
 /* Edit Fundraising - Full Page Styles */
 .edit-fundraising-container {
   min-height: 100vh;
-  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  background: linear-gradient(135deg, #f9f9f9 0%, #f0f0f0 100%);
   padding: 20px;
   display: flex;
   align-items: center;
@@ -17,13 +17,13 @@
 
 .edit-login-card {
   background: white;
-  border-radius: 16px;
+  border-radius: 8px;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
   overflow: hidden;
 }
 
 .edit-login-header {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #2c5f6f 0%, #1e3f47 100%);
   color: white;
   padding: 40px 30px 30px;
   text-align: center;
@@ -37,8 +37,9 @@
 
 .edit-login-header h1 {
   font-size: 28px;
-  font-weight: 700;
+  font-weight: 400;
   margin: 0 0 5px 0;
+  font-family: "Lora", serif;
 }
 
 .edit-login-header p {
@@ -69,7 +70,7 @@
   width: 100%;
   padding: 12px 14px;
   border: 2px solid #e0e0e0;
-  border-radius: 8px;
+  border-radius: 2px;
   font-size: 14px;
   font-family: inherit;
   transition: all 0.3s ease;
@@ -80,8 +81,8 @@
 .edit-form-group textarea:focus,
 .edit-form-group select:focus {
   outline: none;
-  border-color: #667eea;
-  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+  border-color: #2c5f6f;
+  box-shadow: 0 0 0 3px rgba(44, 95, 111, 0.1);
 }
 
 .edit-form-group input.error {
@@ -112,20 +113,22 @@
 .edit-login-button {
   width: 100%;
   padding: 12px;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: #2c5f6f;
   color: white;
   border: none;
-  border-radius: 8px;
+  border-radius: 2px;
   font-size: 15px;
   font-weight: 600;
   cursor: pointer;
   transition: all 0.3s ease;
   margin-top: 10px;
+  font-family: "Inter", sans-serif;
 }
 
 .edit-login-button:hover:not(:disabled) {
   transform: translateY(-2px);
-  box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+  box-shadow: 0 10px 25px rgba(44, 95, 111, 0.4);
+  background: #1e3f47;
 }
 
 .edit-login-button:disabled {
@@ -141,9 +144,9 @@
   width: 100%;
   padding: 10px;
   background: transparent;
-  color: #667eea;
-  border: 2px solid #667eea;
-  border-radius: 8px;
+  color: #2c5f6f;
+  border: 2px solid #2c5f6f;
+  border-radius: 2px;
   font-size: 14px;
   font-weight: 600;
   cursor: pointer;
