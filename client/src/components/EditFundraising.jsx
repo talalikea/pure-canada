@@ -239,7 +239,7 @@ function EditFundraising() {
                       <div className="edit-form-row">
                         <div className="edit-form-group">
                           <label htmlFor={`collected-${campaign.id}`}>
-                            Amount Collected (CA$)
+                            Amount Collected ($)
                           </label>
                           <input
                             id={`collected-${campaign.id}`}
@@ -255,7 +255,7 @@ function EditFundraising() {
 
                         <div className="edit-form-group">
                           <label htmlFor={`goal-${campaign.id}`}>
-                            Goal Amount (CA$)
+                            Goal Amount ($)
                           </label>
                           <input
                             id={`goal-${campaign.id}`}
@@ -423,14 +423,14 @@ function EditFundraising() {
                       <div className="edit-info-item">
                         <span className="edit-info-label">Collected</span>
                         <span className="edit-info-value">
-                          CA${campaign.collected.toLocaleString()}
+                          ${campaign.collected.toLocaleString()}
                         </span>
                       </div>
 
                       <div className="edit-info-item">
                         <span className="edit-info-label">Goal</span>
                         <span className="edit-info-value">
-                          CA${campaign.goal.toLocaleString()}
+                          ${campaign.goal.toLocaleString()}
                         </span>
                       </div>
 
