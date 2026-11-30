@@ -127,7 +127,23 @@ function Fundraising() {
                       <span className="button-icon">ℹ</span>
                       Info
                     </button>
-                    <button className="share-button-uossm">
+                    <button 
+                      className="share-button-uossm"
+                      onClick={() => {
+                        const shareText = `${campaign.title} - ${campaign.description}\n\nSupport this campaign: ${campaign.donationLink}`;
+                        if (navigator.share) {
+                          navigator.share({
+                            title: campaign.title,
+                            text: shareText,
+                            url: window.location.href
+                          });
+                        } else {
+                          // Fallback: copy to clipboard
+                          navigator.clipboard.writeText(shareText);
+                          alert('Campaign details copied to clipboard!');
+                        }
+                      }}
+                    >
                       <span className="button-icon">↗</span>
                       Share
                     </button>
