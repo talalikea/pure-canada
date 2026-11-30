@@ -219,6 +219,32 @@ const content = {
             "Sustainable program model with ongoing support"
           ],
           donationLink: "https://www.zeffy.com/en-CA/donation-form/donate-to-change-lives-24516"
+        },
+        {
+          id: "aleppo-university-hospital",
+          image: "/images/aleppo-hospital.jpg",
+          title: "Aleppo University Hospital Support",
+          location: "Syria",
+          tagline: "Strengthen medical education and healthcare delivery",
+          description: "Support teaching facilities, lecture halls, and essential medical devices at Aleppo University Hospital",
+          badge: "NEW",
+          
+          // Funding tracking (admin can update these)
+          goal: 5000,
+          collected: 0,
+          currency: "USD",
+          
+          details: "Aleppo University Hospital (مشفى حلب الجامعي) is a critical medical institution serving the Aleppo region, providing both patient care and medical education to the next generation of healthcare professionals. This initiative focuses on enhancing the hospital's teaching infrastructure, lecture halls for medical education, and procurement of essential modern medical devices to improve both education quality and patient outcomes.",
+          impact: "Your contribution strengthens medical education and healthcare delivery in Syria, enabling the hospital to train skilled physicians and provide better diagnostic and treatment capabilities to patients in the region.",
+          keyPoints: [
+            "Support for teaching infrastructure and lecture halls",
+            "Procurement of modern medical diagnostic and treatment devices",
+            "Enhanced medical education facilities for trainees",
+            "Improved patient care capabilities",
+            "Sustainable healthcare workforce development",
+            "Direct impact on regional healthcare quality"
+          ],
+          donationLink: "https://www.zeffy.com/en-CA/donation-form/donate-to-change-lives-24516"
         }
       ]
     },
