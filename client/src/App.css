@@ -794,7 +794,7 @@ html[dir="rtl"] .site-header__name {
   text-align: center;
   font-size: 18px;
   line-height: 2;
-  color: rgba(255, 255, 255, 0.9);
+  color: white !important;
   font-weight: 400;
   letter-spacing: 0.3px;
   background: var(--color-dark-bg);
