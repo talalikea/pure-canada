@@ -245,6 +245,33 @@ const content = {
             "Direct impact on regional healthcare quality"
           ],
           donationLink: "https://www.zeffy.com/en-CA/donation-form/donate-to-change-lives-24516"
+        },
+        {
+          id: "building-reconstruction",
+          image: "/images/building-reconstruction.jpg",
+          title: "Building Reconstruction & Rehabilitation",
+          location: "Syria",
+          tagline: "Rebuild communities and restore hope",
+          description: "Support rehabilitation and reconstruction of destroyed and damaged buildings to restore homes and community infrastructure",
+          badge: "URGENT",
+          
+          // Funding tracking (admin can update these)
+          goal: 100000,
+          collected: 0,
+          currency: "USD",
+          
+          details: "Across Syria, countless communities face the humanitarian challenge of destroyed and damaged buildings. This comprehensive reconstruction initiative focuses on rehabilitating residential structures, community centers, and essential infrastructure damaged during conflict. The program prioritizes restoring homes for families, rebuilding schools and healthcare facilities, and reconstructing public spaces that serve as the foundation for community recovery and social cohesion.",
+          impact: "Your contribution directly enables the rebuilding of homes, restoring dignity and security for displaced families, and reconstructing the community infrastructure necessary for sustainable recovery, education access, and economic revitalization.",
+          keyPoints: [
+            "Residential building rehabilitation and reconstruction",
+            "Community center and public space restoration",
+            "School and healthcare facility reconstruction",
+            "Infrastructure repair and modernization",
+            "Employment generation through reconstruction projects",
+            "Long-term community stability and recovery",
+            "Support for displaced families to return home"
+          ],
+          donationLink: "https://www.zeffy.com/en-CA/donation-form/donate-to-change-lives-24516"
         }
       ]
     },
