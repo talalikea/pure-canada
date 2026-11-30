@@ -1,7 +1,9 @@
 :root {
   --color-dark: #525252;
   --color-primary: #00d7e6;
+  --color-primary-rgb: 0, 215, 230;
   --color-secondary: #01b1e2;
+  --color-secondary-rgb: 1, 177, 226;
   --color-white: #ffffff;
   --color-ink: #1a1a1a;
   --color-muted: #808080;

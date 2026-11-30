@@ -6,6 +6,7 @@ const content = {
     nav: {
       home: "Home",
       programs: "Programs",
+      fundraising: "Fundraising",
       about: "About",
       events: "Events",
       gallery: "Gallery",
@@ -161,6 +162,66 @@ const content = {
         },
       ],
     },
+    fundraising: {
+      title: "Fundraising Campaigns",
+      lede: "Support transformative educational initiatives that build a healthier, more skilled world",
+      campaigns: [
+        {
+          id: "icrf-scholarship",
+          image: "/images/icrf-radiology.svg",
+          title: "ICRF Scholarship Fund",
+          location: "International",
+          tagline: "Train the next generation of radiologists",
+          description: "Support emerging-market radiologists in mastering advanced imaging skills",
+          badge: "ACTIVE",
+          
+          // Funding tracking (admin can update these)
+          goal: 1200,
+          collected: 600,
+          currency: "CAD",
+          studentGoal: 10,
+          studentsSupported: 5,
+          
+          details: "The International Certificate in Radiology Fundamentals (ICRF) is an accredited online program from the University of British Columbia designed for radiologist trainees in emerging nations. This 44-week comprehensive program covers 8 specialized units including physics, MSK imaging, abdominal radiology, neuroradiology, cardiothoracic imaging, obstetric/gynecological imaging, pediatric radiology, and intervention techniques.",
+          impact: "Your contribution directly enables talented radiology professionals to complete rigorous training and return to their communities with advanced diagnostic capabilities, improving patient care across the region.",
+          keyPoints: [
+            "Accredited by University of British Columbia (certified annually since 2021)",
+            "Online learning via Moodle with recorded lectures and interactive sessions",
+            "Mentorship from experienced radiologists globally",
+            "Professional certificate recognized internationally",
+            "Target cohort: 2026 course (February–December)"
+          ],
+          donationLink: "https://www.zeffy.com/en-CA/donation-form/donate-to-change-lives-24516"
+        },
+        {
+          id: "computer-education",
+          image: "/images/computer-education.svg",
+          title: "Computer Education Initiative",
+          location: "International",
+          tagline: "Empower 200 children with digital skills",
+          description: "Provide comprehensive computer education including Microsoft and AI fundamentals to 200 children",
+          badge: "NEW",
+          
+          // Funding tracking (admin can update these)
+          goal: 35000,
+          collected: 0,
+          currency: "CAD",
+          studentGoal: 200,
+          studentsSupported: 0,
+          
+          details: "This comprehensive computer education program aims to teach 200 children essential digital literacy, Microsoft Office applications, and foundational artificial intelligence concepts. The program requires complete infrastructure setup including a dedicated learning space, computers, desks, chairs, and learning materials to ensure a productive learning environment.",
+          impact: "Your contribution directly enables children in underserved communities to gain critical digital skills that will prepare them for future educational and career opportunities in the technology-driven world.",
+          keyPoints: [
+            "Comprehensive curriculum: Basic computer literacy, Microsoft Office, and AI fundamentals",
+            "Complete infrastructure: Learning space, computers, desks, and chairs",
+            "Target: 200 children from 1 learning center",
+            "Hands-on, practical learning approach",
+            "Sustainable program model with ongoing support"
+          ],
+          donationLink: "https://www.zeffy.com/en-CA/donation-form/donate-to-change-lives-24516"
+        }
+      ]
+    },
     contact: {
       title: "Get in Touch",
       lede: "We welcome inquiries from volunteers, partners, donors, and community members.",
@@ -179,6 +240,7 @@ const content = {
     nav: {
       home: "الرئيسية",
       programs: "البرامج",
+      fundraising: "حملات التبرع",
       about: "من نحن",
       events: "الفعاليات",
       gallery: "معرض الصور",
@@ -332,6 +394,66 @@ const content = {
           caption: "توزيع الحقائب المدرسية والقرطاسية على الأطفال في فعالية مجتمعية.",
         },
       ],
+    },
+    fundraising: {
+      title: "حملات التبرع",
+      lede: "دعم المبادرات التعليمية التحويلية التي تبني عالماً أكثر صحة ومهارة",
+      campaigns: [
+        {
+          id: "icrf-scholarship",
+          image: "/images/icrf-radiology.svg",
+          title: "صندوق منح الشهادة الدولية في أساسيات الأشعة",
+          location: "دولي",
+          tagline: "تدريب الجيل القادم من أطباء الأشعة",
+          description: "دعم أطباء الأشعة من الدول الناشئة في إتقان مهارات التصوير المتقدمة",
+          badge: "ACTIVE",
+          
+          // تتبع التمويل (يمكن للمسؤول تحديث هذه القيم)
+          goal: 1200,
+          collected: 600,
+          currency: "CAD",
+          studentGoal: 10,
+          studentsSupported: 5,
+          
+          details: "الشهادة الدولية في أساسيات الأشعة (ICRF) هي برنامج معتمد عبر الإنترنت من جامعة بريتيش كولومبيا مصمم لمتدربي الأشعة في الدول الناشئة. يغطي هذا البرنامج الشامل الذي يستغرق 44 أسبوعاً 8 وحدات متخصصة تشمل الفيزياء والتصوير العضلي الهيكلي والأشعة البطنية والأشعة العصبية والتصوير القلبي الصدري والتصوير النسائي وطب الأطفال والتدخلات الإشعاعية.",
+          impact: "يذهب تبرعك مباشرة لتمكين محترفي الأشعة الموهوبين من إكمال برنامج تدريب صارم والعودة إلى مجتمعاتهم بقدرات تشخيصية متقدمة، مما يحسن الرعاية الصحية في المنطقة.",
+          keyPoints: [
+            "معتمد من جامعة بريتيش كولومبيا (معتمد سنوياً منذ 2021)",
+            "التعلم عبر الإنترنت عبر Moodle مع محاضرات مسجلة وجلسات تفاعلية",
+            "التوجيه من أطباء الأشعة ذوي الخبرة على مستوى العالم",
+            "شهادة مهنية معترف بها دولياً",
+            "الفئة المستهدفة: دورة 2026 (فبراير–ديسمبر)"
+          ],
+          donationLink: "https://www.zeffy.com/en-CA/donation-form/donate-to-change-lives-24516"
+        },
+        {
+          id: "computer-education",
+          image: "/images/computer-education.svg",
+          title: "مبادرة تعليم الحاسوب",
+          location: "دولي",
+          tagline: "تمكين 200 طفل بمهارات رقمية",
+          description: "توفير تعليم حاسوب شامل يشمل تطبيقات مايكروسوفت والمفاهيم الأساسية للذكاء الاصطناعي لـ 200 طفل",
+          badge: "NEW",
+          
+          // تتبع التمويل (يمكن للمسؤول تحديث هذه القيم)
+          goal: 35000,
+          collected: 0,
+          currency: "CAD",
+          studentGoal: 200,
+          studentsSupported: 0,
+          
+          details: "يهدف هذا البرنامج الشامل لتعليم الحاسوب إلى تعليم 200 طفل الثقافة الرقمية الأساسية وتطبيقات مايكروسوفت أوفيس والمفاهيم الأساسية للذكاء الاصطناعي. يتطلب البرنامج إعداد بنية تحتية كاملة تشمل مساحة تعليمية مخصصة وأجهزة حاسوب وأثاث (مكاتب وكراسي) ومواد تعليمية لضمان بيئة تعليمية منتجة.",
+          impact: "يساهم تبرعك بشكل مباشر في تمكين الأطفال في المجتمعات المحرومة بمهارات رقمية حيوية تحضرهم للفرص التعليمية والوظيفية المستقبلية في عالم يعتمد على التكنولوجيا.",
+          keyPoints: [
+            "منهج شامل: محو الأمية الحاسوبية الأساسية، مايكروسوفت أوفيس، ومبادئ الذكاء الاصطناعي",
+            "بنية تحتية كاملة: مساحة تعليمية وأجهزة حاسوب ومكاتب وكراسي",
+            "الهدف: 200 طفل من مركز تعليمي واحد",
+            "نهج عملي وتطبيقي للتعلم",
+            "نموذج برنامج مستدام مع دعم مستمر"
+          ],
+          donationLink: "https://www.zeffy.com/en-CA/donation-form/donate-to-change-lives-24516"
+        }
+      ]
     },
     contact: {
       title: "تواصل معنا",

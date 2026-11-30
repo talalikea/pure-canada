@@ -3,6 +3,7 @@ import Header from "./components/Header";
 import Hero from "./components/Hero";
 import Impact from "./components/Impact";
 import Programs from "./components/Programs";
+import Fundraising from "./components/Fundraising";
 import About from "./components/About";
 import Gallery from "./components/Gallery";
 import Events from "./components/Events";
@@ -32,6 +33,7 @@ function App() {
         <Gallery />
         <Impact />
         <Programs />
+        <Fundraising />
         <About />
         <Events />
         <Contact />

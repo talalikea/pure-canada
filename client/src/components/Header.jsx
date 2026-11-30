@@ -13,6 +13,7 @@ function Header() {
     { href: "#top", label: t.nav.home },
     { href: "#gallery", label: t.nav.gallery },
     { href: "#programs", label: t.nav.programs },
+    { href: "#fundraising", label: t.nav.fundraising },
     { href: "#about", label: t.nav.about },
     { href: "#contact", label: t.nav.contact },
   ];
