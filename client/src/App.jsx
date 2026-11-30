@@ -5,6 +5,7 @@ import Impact from "./components/Impact";
 import Gallery from "./components/Gallery";
 import Programs from "./components/Programs";
 import Fundraising from "./components/Fundraising";
+import ImpactStories from "./components/ImpactStories";
 import About from "./components/About";
 import Events from "./components/Events";
 import Contact from "./components/Contact";
@@ -34,6 +35,7 @@ function App() {
         <Gallery />
         <Programs />
         <Fundraising />
+        <ImpactStories />
         <About />
         <Events />
         <Contact />

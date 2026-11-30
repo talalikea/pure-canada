@@ -7,6 +7,7 @@ const content = {
       home: "Home",
       programs: "Programs",
       fundraising: "Fundraising",
+      impactStories: "Impact Stories",
       about: "About",
       events: "Events",
       gallery: "Gallery",
@@ -275,6 +276,60 @@ const content = {
         }
       ]
     },
+    impactStories: {
+      title: "Impact Stories",
+      lede: "Real change happening on the ground",
+      stories: [
+        {
+          id: "aleppo-medical-course",
+          image: "/images/aleppo-course-1.jpg",
+          images: [
+            "/images/aleppo-course-1.jpg",
+            "/images/aleppo-course-2.jpg",
+            "/images/aleppo-course-3.jpg",
+            "/images/aleppo-course-4.jpg"
+          ],
+          title: "Advanced Medical Training at Aleppo University",
+          location: "Aleppo, Syria",
+          badge: "✓ COMPLETED",
+          description: "Comprehensive medical education program delivering advanced clinical training and professional development to doctors and healthcare professionals in Aleppo.",
+          highlights: [
+            "Intensive clinical skills workshop for practicing physicians",
+            "Advanced diagnostic and treatment protocols",
+            "Hands-on training with modern medical equipment",
+            "Professional certification for participants",
+            "Strengthened capacity of local healthcare workforce"
+          ]
+        },
+        {
+          id: "aleppo-hospital-renovation",
+          image: "/images/aleppo-hospital-1.jpg",
+          images: [
+            "/images/aleppo-hospital-1.jpg",
+            "/images/aleppo-hospital-2.jpg",
+            "/images/aleppo-hospital-3.jpg",
+            "/images/aleppo-hospital-4.jpg",
+            "/images/aleppo-hospital-5.jpg",
+            "/images/aleppo-hospital-6.jpg",
+            "/images/aleppo-hospital-7.jpg",
+            "/images/aleppo-hospital-8.jpg"
+          ],
+          title: "Rehabilitation & Restoration of Aleppo University Hospital Facilities",
+          location: "Aleppo, Syria",
+          badge: "✓ COMPLETED",
+          description: "Comprehensive restoration and rehabilitation of scientific halls and teaching facilities at Aleppo University Hospital, including modern infrastructure upgrades and educational space improvements.",
+          highlights: [
+            "Restoration of scientific lecture halls and teaching spaces",
+            "Modern classroom infrastructure with multimedia capabilities",
+            "Improved lighting, climate control, and acoustics",
+            "Professional meeting and seminar rooms",
+            "Enhanced medical education facilities for trainees",
+            "Restored dignity to medical teaching institutions",
+            "Foundation for sustainable healthcare education"
+          ]
+        }
+      ]
+    },
     contact: {
       title: "Get in Touch",
       lede: "We welcome inquiries from volunteers, partners, donors, and community members.",
@@ -294,6 +349,7 @@ const content = {
       home: "الرئيسية",
       programs: "البرامج",
       fundraising: "حملات التبرع",
+      impactStories: "قصص التأثير",
       about: "من نحن",
       events: "الفعاليات",
       gallery: "معرض الصور",
@@ -505,6 +561,60 @@ const content = {
             "نموذج برنامج مستدام مع دعم مستمر"
           ],
           donationLink: "https://www.zeffy.com/en-CA/donation-form/donate-to-change-lives-24516"
+        }
+      ]
+    },
+    impactStories: {
+      title: "قصص التأثير",
+      lede: "التغيير الحقيقي يحدث على أرض الواقع",
+      stories: [
+        {
+          id: "aleppo-medical-course",
+          image: "/images/aleppo-course-1.jpg",
+          images: [
+            "/images/aleppo-course-1.jpg",
+            "/images/aleppo-course-2.jpg",
+            "/images/aleppo-course-3.jpg",
+            "/images/aleppo-course-4.jpg"
+          ],
+          title: "برنامج التدريب الطبي المتقدم بجامعة حلب",
+          location: "حلب، سوريا",
+          badge: "✓ مكتمل",
+          description: "برنامج تعليم طبي شامل يقدم تدريباً سريرياً متقدماً وتطويراً مهنياً للأطباء والمهنيين الصحيين في حلب.",
+          highlights: [
+            "ورشة عمل مكثفة في المهارات السريرية للأطباء الممارسين",
+            "بروتوكولات تشخيصية وعلاجية متقدمة",
+            "تدريب عملي باستخدام معدات طبية حديثة",
+            "شهادة مهنية للمشاركين",
+            "تعزيز القدرات المهنية للعاملين في القطاع الصحي المحلي"
+          ]
+        },
+        {
+          id: "aleppo-hospital-renovation",
+          image: "/images/aleppo-hospital-1.jpg",
+          images: [
+            "/images/aleppo-hospital-1.jpg",
+            "/images/aleppo-hospital-2.jpg",
+            "/images/aleppo-hospital-3.jpg",
+            "/images/aleppo-hospital-4.jpg",
+            "/images/aleppo-hospital-5.jpg",
+            "/images/aleppo-hospital-6.jpg",
+            "/images/aleppo-hospital-7.jpg",
+            "/images/aleppo-hospital-8.jpg"
+          ],
+          title: "إعادة تأهيل واستعادة مرافق مشفى جامعة حلب",
+          location: "حلب، سوريا",
+          badge: "✓ مكتمل",
+          description: "إعادة تأهيل وترميم شاملة للقاعات العلمية ومرافق التدريس في مشفى جامعة حلب، بما في ذلك تحديثات البنية التحتية الحديثة وتحسينات المساحات التعليمية.",
+          highlights: [
+            "استعادة القاعات العلمية والمساحات التدريسية",
+            "بنية تحتية حديثة للفصول الدراسية مع إمكانيات الوسائط المتعددة",
+            "تحسين الإضاءة والتحكم بالمناخ والصوتيات",
+            "قاعات احترافية للاجتماعات والندوات العلمية",
+            "تعزيز مرافق التعليم الطبي للمتدربين",
+            "استعادة كرامة المؤسسات الطبية التعليمية",
+            "أساس للتعليم الطبي المستدام"
+          ]
         }
       ]
     },

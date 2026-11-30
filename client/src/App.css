@@ -2002,6 +2002,13 @@ html[dir="rtl"] .site-footer__col h4 {
   background: var(--color-teal);
 }
 
+.badge-urgent {
+  background: #d32f2f;
+  color: white !important;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
 /* Campaign Body */
 .campaign-body-uossm {
   padding: 32px;
@@ -2762,3 +2769,760 @@ body { background: var(--color-white); color: var(--color-ink); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* ---------- IMPACT STORIES ---------- */
+.impact-stories {
+  padding: 80px 0;
+  background: #fafaf9;
+}
+
+.stories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 32px;
+  margin-top: 48px;
+}
+
+.story-card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.story-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  transform: translateY(-4px);
+}
+
+.story-image {
+  position: relative;
+  width: 100%;
+  height: 240px;
+  overflow: hidden;
+  background: #e5e5e5;
+  cursor: pointer;
+}
+
+.story-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.story-card:hover .story-image img {
+  transform: scale(1.05);
+}
+
+.story-image-count {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.story-card:hover .story-image-count {
+  opacity: 1;
+}
+
+.story-image-count svg {
+  display: block;
+}
+
+.story-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(33, 79, 69, 0.95);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.story-content {
+  padding: 24px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.story-content h3 {
+  font-family: "Lora", serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 8px 0;
+  line-height: 1.4;
+}
+
+.story-location {
+  font-size: 13px;
+  color: #666;
+  margin: 0 0 12px 0;
+  font-weight: 500;
+}
+
+.story-description {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+  margin: 0 0 16px 0;
+  flex: 1;
+}
+
+.story-highlights {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-top: 1px solid #eee;
+  padding-top: 16px;
+}
+
+.story-highlights li {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .impact-stories {
+    padding: 60px 0;
+  }
+
+  .stories-grid {
+    gap: 24px;
+  }
+
+  .story-image {
+    height: 200px;
+  }
+
+  .story-content h3 {
+    font-size: 18px;
+  }
+}
+
+/* ========== COMPREHENSIVE MOBILE IMPROVEMENTS ========== */
+
+/* Mobile Hero Section */
+@media (max-width: 768px) {
+  .hero {
+    padding: 60px 0;
+    min-height: auto;
+  }
+
+  .hero__grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .hero__content h1 {
+    font-size: 28px;
+  }
+
+  .hero__content p {
+    font-size: 16px;
+  }
+
+  .hero__cta {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .hero__cta .btn {
+    width: 100%;
+  }
+
+  .hero__image {
+    height: 280px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 40px 0;
+  }
+
+  .hero__content h1 {
+    font-size: 24px;
+  }
+
+  .hero__image {
+    height: 200px;
+  }
+
+  .hero__cta {
+    gap: 10px;
+  }
+}
+
+/* Mobile Impact Section */
+@media (max-width: 768px) {
+  .impact__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .impact__card h3 {
+    font-size: 16px;
+  }
+
+  .impact__card p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .impact {
+    padding: 40px 0;
+  }
+
+  .impact__grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .impact__card {
+    padding: 16px;
+  }
+
+  .impact__card h3 {
+    font-size: 15px;
+  }
+}
+
+/* Mobile Gallery Section */
+@media (max-width: 768px) {
+  .gallery {
+    padding: 60px 0;
+  }
+
+  .gallery__grid {
+    grid-auto-rows: 180px;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery__grid {
+    grid-template-columns: 1fr;
+    grid-auto-rows: 200px;
+    gap: 12px;
+  }
+}
+
+/* Mobile Programs Section */
+@media (max-width: 768px) {
+  .programs {
+    padding: 60px 0;
+  }
+
+  .programs__grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .program-panel {
+    padding: 20px;
+  }
+
+  .program-panel h3 {
+    font-size: 18px;
+  }
+
+  .program-panel p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .programs__grid {
+    gap: 16px;
+  }
+
+  .program-panel {
+    padding: 16px;
+  }
+}
+
+/* Mobile Fundraising Section */
+@media (max-width: 768px) {
+  .fundraising {
+    padding: 60px 0;
+  }
+
+  .campaigns-grid-uossm {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .campaign-card-uossm {
+    max-width: 100%;
+  }
+
+  .campaign-title-uossm {
+    font-size: 18px;
+  }
+
+  .campaign-body-uossm {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .fundraising-header {
+    text-align: center;
+  }
+
+  .fundraising-title {
+    font-size: 24px;
+  }
+
+  .fundraising-lede {
+    font-size: 15px;
+  }
+
+  .campaign-image-uossm {
+    height: 200px;
+  }
+
+  .campaign-title-uossm {
+    font-size: 16px;
+  }
+
+  .campaign-location-uossm {
+    font-size: 12px;
+  }
+
+  .campaign-funding-uossm {
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .campaign-collected-uossm,
+  .campaign-goal-uossm {
+    font-size: 13px;
+  }
+}
+
+/* Mobile Impact Stories Section */
+@media (max-width: 768px) {
+  .impact-stories {
+    padding: 50px 0;
+  }
+
+  .stories-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .story-image {
+    height: 220px;
+  }
+
+  .story-content {
+    padding: 16px;
+  }
+
+  .story-content h3 {
+    font-size: 17px;
+  }
+
+  .story-description {
+    font-size: 13px;
+  }
+
+  .story-highlights {
+    gap: 6px;
+  }
+
+  .story-highlights li {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .story-image {
+    height: 180px;
+  }
+
+  .story-content {
+    padding: 12px;
+  }
+
+  .story-content h3 {
+    font-size: 15px;
+  }
+
+  .story-location {
+    font-size: 12px;
+  }
+}
+
+/* Mobile About Section */
+@media (max-width: 768px) {
+  .about {
+    padding: 60px 0;
+  }
+
+  .about__intro {
+    padding: 32px;
+  }
+
+  .about__intro p {
+    font-size: 15px;
+  }
+
+  .about__values {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 32px;
+  }
+
+  .value-item h3 {
+    font-size: 15px;
+  }
+
+  .value-item p {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about__intro {
+    padding: 20px;
+  }
+
+  .about__values {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 20px;
+  }
+
+  .value-item {
+    padding: 16px;
+  }
+
+  .value-item h3 {
+    font-size: 14px;
+  }
+}
+
+/* Mobile Events Section */
+@media (max-width: 768px) {
+  .events {
+    padding: 60px 0;
+  }
+
+  .events-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .event-card {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .event-card h3 {
+    font-size: 17px;
+  }
+
+  .event-card p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .events-grid {
+    gap: 16px;
+  }
+
+  .event-card {
+    padding: 16px;
+  }
+
+  .event-card h3 {
+    font-size: 15px;
+  }
+}
+
+/* Mobile Contact Section */
+@media (max-width: 768px) {
+  .contact {
+    padding: 60px 0;
+  }
+
+  .contact__grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .contact__content h2 {
+    font-size: 22px;
+  }
+
+  .contact__value {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact__content h2 {
+    font-size: 20px;
+  }
+
+  .contact-form {
+    padding: 20px;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    font-size: 16px; /* Prevents zoom on iOS */
+    padding: 12px;
+  }
+
+  .contact-form button {
+    font-size: 16px;
+    padding: 14px 24px;
+  }
+}
+
+/* Mobile Footer */
+@media (max-width: 768px) {
+  .site-footer {
+    padding: 40px 0 24px;
+  }
+
+  .site-footer__grid {
+    gap: 32px;
+  }
+
+  .site-footer__link {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .site-footer {
+    padding: 32px 0 16px;
+  }
+
+  .site-footer__grid {
+    gap: 24px;
+  }
+
+  .site-footer__copy {
+    font-size: 12px;
+  }
+}
+
+/* Mobile Modal/Gallery */
+@media (max-width: 768px) {
+  .modal-content {
+    max-width: 95vw;
+    max-height: 95vh;
+    border-radius: 4px;
+  }
+
+  .modal-header {
+    padding: 16px 20px;
+  }
+
+  .modal-header h2 {
+    font-size: 18px;
+  }
+
+  .modal-body {
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .modal-image-container img {
+    max-height: 300px;
+  }
+
+  .modal-nav {
+    width: 36px;
+    height: 36px;
+    font-size: 20px;
+  }
+
+  .thumbnail {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .modal-content {
+    max-width: 98vw;
+    max-height: 98vh;
+  }
+
+  .modal-header {
+    padding: 12px 16px;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .modal-header h2 {
+    font-size: 16px;
+  }
+
+  .modal-counter {
+    font-size: 12px;
+  }
+
+  .modal-body {
+    gap: 8px;
+    padding: 8px;
+    min-height: auto;
+  }
+
+  .modal-image-container img {
+    max-height: 250px;
+  }
+
+  .modal-nav {
+    width: 32px;
+    height: 32px;
+    font-size: 18px;
+  }
+
+  .modal-nav--prev {
+    left: 4px;
+  }
+
+  .modal-nav--next {
+    right: 4px;
+  }
+
+  .modal-thumbnails {
+    padding: 8px 12px;
+    gap: 6px;
+  }
+
+  .thumbnail {
+    width: 50px;
+    height: 50px;
+  }
+
+  .modal-footer {
+    padding: 6px 12px;
+    font-size: 10px;
+  }
+}
+
+/* Touch-friendly improvements */
+@media (hover: none) and (pointer: coarse) {
+  /* Increase touch target sizes */
+  .btn,
+  .btn--solid,
+  .donate-button,
+  button {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  .site-nav a {
+    padding: 12px 0;
+  }
+
+  .story-card {
+    cursor: pointer;
+  }
+
+  .modal-nav,
+  .modal-close {
+    min-height: 48px;
+    min-width: 48px;
+  }
+
+  /* Remove hover effects on touch devices */
+  .campaign-card:hover {
+    transform: none;
+  }
+
+  .story-card:hover {
+    transform: none;
+  }
+
+  /* Better touch feedback */
+  .btn,
+  button,
+  a[role="button"] {
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0.1);
+  }
+}
+
+/* Safe area for notched devices */
+@supports (padding: max(0px)) {
+  body {
+    padding-left: max(0px, env(safe-area-inset-left));
+    padding-right: max(0px, env(safe-area-inset-right));
+  }
+
+  .site-header__inner,
+  .container {
+    padding-left: max(16px, env(safe-area-inset-left));
+    padding-right: max(16px, env(safe-area-inset-right));
+  }
+}
+
+/* Landscape orientation on mobile */
+@media (max-width: 768px) and (orientation: landscape) {
+  .app {
+    padding-top: 60px;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 32px 0;
+  }
+
+  .hero__grid {
+    gap: 16px;
+  }
+
+  .hero__image {
+    height: 200px;
+  }
+
+  .hero__content h1 {
+    font-size: 20px;
+  }
+
+  .hero__content p {
+    font-size: 14px;
+  }
+
+  .stories-grid,
+  .programs__grid,
+  .events-grid,
+  .about__values {
+    grid-template-columns: 1fr;
+  }
+}
+
+
