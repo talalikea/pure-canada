@@ -883,7 +883,7 @@ html[dir="rtl"] .site-header__name {
 
 .about__values {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 0;
   margin: 0;
   background: var(--color-dark-bg);
@@ -894,13 +894,13 @@ html[dir="rtl"] .site-header__name {
 .about__item {
   display: flex;
   flex-direction: column;
-  gap: 16px;
-  padding: 48px 40px;
+  gap: 14px;
+  padding: 40px 32px;
   background: var(--color-dark-bg);
   border-radius: 0;
   border-top: none;
-  font-size: 14px;
-  line-height: 1.8;
+  font-size: 13px;
+  line-height: 1.75;
   color: rgba(255, 255, 255, 0.85);
   font-weight: 400;
   box-shadow: none;
@@ -909,7 +909,7 @@ html[dir="rtl"] .site-header__name {
   position: relative;
   text-align: center;
   border-right: 1px solid rgba(255, 255, 255, 0.1);
-  min-height: 280px;
+  min-height: 260px;
   justify-content: center;
 }
 
@@ -930,20 +930,20 @@ html[dir="rtl"] .site-header__name {
 
 .about__item strong {
   color: white;
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 400;
-  letter-spacing: 0.3px;
+  letter-spacing: 0.2px;
   font-family: var(--font-primary);
   display: block;
-  margin-bottom: 16px;
-  line-height: 1.4;
+  margin-bottom: 12px;
+  line-height: 1.35;
 }
 
 .about__item span {
-  font-size: 14px;
-  line-height: 1.65;
+  font-size: 13px;
+  line-height: 1.6;
   font-weight: 400;
-  letter-spacing: 0.2px;
+  letter-spacing: 0.15px;
 }
 
 /* ---------- CONTACT/CTA SECTION ---------- */
