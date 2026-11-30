@@ -2,10 +2,10 @@ import { useEffect, useState } from "react";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
 import Impact from "./components/Impact";
+import Gallery from "./components/Gallery";
 import Programs from "./components/Programs";
 import Fundraising from "./components/Fundraising";
 import About from "./components/About";
-import Gallery from "./components/Gallery";
 import Events from "./components/Events";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
@@ -30,8 +30,8 @@ function App() {
       <Header />
       <main>
         <Hero />
-        <Gallery />
         <Impact />
+        <Gallery />
         <Programs />
         <Fundraising />
         <About />
