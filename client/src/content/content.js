@@ -168,7 +168,7 @@ const content = {
       campaigns: [
         {
           id: "icrf-scholarship",
-          image: "/images/icrf-radiology.svg",
+          image: "/images/icrf-radiology.jpg",
           title: "ICRF Scholarship Fund",
           location: "International",
           tagline: "Train the next generation of radiologists",
@@ -178,7 +178,7 @@ const content = {
           // Funding tracking (admin can update these)
           goal: 1200,
           collected: 600,
-          currency: "CAD",
+          currency: "USD",
           studentGoal: 10,
           studentsSupported: 5,
           
@@ -195,7 +195,7 @@ const content = {
         },
         {
           id: "computer-education",
-          image: "/images/computer-education.svg",
+          image: "/images/computer-education.jpg",
           title: "Computer Education Initiative",
           location: "International",
           tagline: "Empower 200 children with digital skills",
@@ -205,7 +205,7 @@ const content = {
           // Funding tracking (admin can update these)
           goal: 35000,
           collected: 0,
-          currency: "CAD",
+          currency: "USD",
           studentGoal: 200,
           studentsSupported: 0,
           
@@ -401,7 +401,7 @@ const content = {
       campaigns: [
         {
           id: "icrf-scholarship",
-          image: "/images/icrf-radiology.svg",
+          image: "/images/icrf-radiology.jpg",
           title: "صندوق منح الشهادة الدولية في أساسيات الأشعة",
           location: "دولي",
           tagline: "تدريب الجيل القادم من أطباء الأشعة",
@@ -411,7 +411,7 @@ const content = {
           // تتبع التمويل (يمكن للمسؤول تحديث هذه القيم)
           goal: 1200,
           collected: 600,
-          currency: "CAD",
+          currency: "USD",
           studentGoal: 10,
           studentsSupported: 5,
           
@@ -428,7 +428,7 @@ const content = {
         },
         {
           id: "computer-education",
-          image: "/images/computer-education.svg",
+          image: "/images/computer-education.jpg",
           title: "مبادرة تعليم الحاسوب",
           location: "دولي",
           tagline: "تمكين 200 طفل بمهارات رقمية",
@@ -438,7 +438,7 @@ const content = {
           // تتبع التمويل (يمكن للمسؤول تحديث هذه القيم)
           goal: 35000,
           collected: 0,
-          currency: "CAD",
+          currency: "USD",
           studentGoal: 200,
           studentsSupported: 0,
           
