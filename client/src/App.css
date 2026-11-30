@@ -794,13 +794,17 @@ html[dir="rtl"] .site-header__name {
   text-align: center;
   font-size: 18px;
   line-height: 2;
-  color: white !important;
   font-weight: 400;
   letter-spacing: 0.3px;
   background: var(--color-dark-bg);
   padding: 120px 60px;
   width: 100%;
   font-family: var(--font-secondary);
+  color: white;
+}
+
+.about .about__intro {
+  color: white;
 }
 
 .about .container {
