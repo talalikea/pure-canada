@@ -7,7 +7,7 @@ const content = {
       home: "Home",
       programs: "Programs",
       fundraising: "Fundraising",
-      impactStories: "Impact Stories",
+      impactStories: "Achievements",
       about: "About",
       events: "Events",
       gallery: "Gallery",
@@ -277,7 +277,7 @@ const content = {
       ]
     },
     impactStories: {
-      title: "Impact Stories",
+      title: "Achievements",
       lede: "Real change happening on the ground",
       stories: [
         {
@@ -349,7 +349,7 @@ const content = {
       home: "الرئيسية",
       programs: "البرامج",
       fundraising: "حملات التبرع",
-      impactStories: "قصص التأثير",
+      impactStories: "الإنجازات",
       about: "من نحن",
       events: "الفعاليات",
       gallery: "معرض الصور",
@@ -565,7 +565,7 @@ const content = {
       ]
     },
     impactStories: {
-      title: "قصص التأثير",
+      title: "الإنجازات",
       lede: "التغيير الحقيقي يحدث على أرض الواقع",
       stories: [
         {
