@@ -803,10 +803,6 @@ html[dir="rtl"] .site-header__name {
   color: white;
 }
 
-.about .about__intro {
-  color: white;
-}
-
 .about .container {
   width: 100%;
   max-width: 1140px;

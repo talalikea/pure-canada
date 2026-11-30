@@ -118,8 +118,12 @@ img {
   margin: 0 auto 56px;
   font-weight: 400;
   letter-spacing: 0.3px;
-  color: var(--color-teal);
+  color: white;
   font-family: var(--font-primary);
+}
+
+.impact .section-title--center {
+  color: white;
 }
 
 .section-lede {
@@ -127,6 +131,11 @@ img {
   font-size: 15px;
   line-height: 1.8;
   font-weight: 400;
+}
+
+.about .section-lede,
+.about .about__intro {
+  color: white;
 }
 
 .btn {
